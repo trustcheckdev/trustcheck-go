@@ -1,4 +1,4 @@
-[![TrustCheck — Exposure intelligence](https://raw.githubusercontent.com/trustcheckdev/trustcheckdev/main/trustcheck.svg)](https://trustchecked.org/)
+[![TrustCheck — Exposure intelligence](https://raw.githubusercontent.com/trustcheckdev/trustcheckdev/main/assets/hero.webp)](https://trustchecked.org/)
 
 # TrustCheck for Go
 
