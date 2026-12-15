@@ -1,0 +1,6 @@
+/bin/
+/trustcheck
+*.exe
+*.test
+coverage.out
+.env
